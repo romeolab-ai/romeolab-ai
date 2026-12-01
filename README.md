@@ -7,10 +7,17 @@
 [![GitHub](https://img.shields.io/badge/GitHub-@romeolab--ai-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/romeolab-ai)
 [![Email](https://img.shields.io/badge/Email-pratyushpratapsingh5%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pratyushpratapsingh5@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Greater%20Noida%2C%20India-0F766E?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+[![Live Portfolio](https://img.shields.io/badge/LIVE_PORTFOLIO-romeolab--ai.github.io-E8DC1E?style=for-the-badge&logo=googlechrome&logoColor=0B0B0D)](https://romeolab-ai.github.io/)
 
 </div>
 
 ---
+
+## 🌐 Featured Portfolio — [romeolab-ai.github.io](https://romeolab-ai.github.io/)
+
+> **Interactive 5-Chapter Developer & AI Creative Tech Portfolio** — cursor torch & 3D Hero reveal, interactive startup/pipeline case diagrams (`TrustCam Live`, `@RomeoAILab`, `BUDU & CUPID`), animated evidence showcase, and one-click **Recruiter Plain Mode**.
+>
+> 👉 **[Launch Live Site](https://romeolab-ai.github.io/)** · **[Repository](https://github.com/romeolab-ai/romeolab-ai.github.io)**
 
 ## 👨💻 About Me
 
